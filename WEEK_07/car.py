@@ -108,11 +108,15 @@ class Car:
     def getSpeed(self):
         return self.speed 
 
-    def accelerate(self): 
-        self.speed += 10
-        if self.speed > self.topSpeed: 
-            self.speed = self.topSpeed 
-            raise SpeedException("Cannot accelerate above top speed: "+str(self.topSpeed))
+   def accelerate(self):
+    if self.__driver == None:
+        raise NoDriverException()
+
+    self.speed += 10
+
+    if self.speed > self.topSpeed:
+        self.speed = self.topSpeed
+        raise SpeedException("Cannot accelerate above top speed: " + str(self.topSpeed))
     
     def decelerate(self): 
         self.speed -= 10
