@@ -82,10 +82,19 @@
 #TASK 3.1 
 class SpeedException(Exception): 
     pass 
+
+class NoDriverException(Exception):
+    def __init__(self):
+        super().__init__("Cannot drive without a Driver")
+
 class Car: 
     def __init__(self, topSpeed): 
         self.speed = 0
+        self.__driver = None
         self.setTopSpeed(topSpeed)
+
+    def setDriver(self, driver):
+        self.__driver = driver
     
     def setTopSpeed(self,topSpeed):
         if topSpeed > 0: 
