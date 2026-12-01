@@ -67,7 +67,7 @@ class PaidEmployee(metaclass=abc.ABCMeta):
     def get_staff_info(self):
         pass
 
-# Employee = PaidEmployee()
+# Employee = PaidEmployee()``
 
 teacher = TeachingStaff("John", "Smith", 101,
                         "Mathematics", 2)
