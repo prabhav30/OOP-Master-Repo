@@ -118,12 +118,15 @@ class Car:
         self.speed = self.topSpeed
         raise SpeedException("Cannot accelerate above top speed: " + str(self.topSpeed))
     
-    def decelerate(self): 
+    def decelerate(self):
+        if self.__driver == None:
+            raise NoDriverException()
+
         self.speed -= 10
 
-        if self.speed < 0: 
-            self.speed = 0 
-            raise SpeedException("Cannot decelerate below zero !")
+        if self.speed < 0:
+            self.speed = 0
+            raise SpeedException("Cannot decelerate below 0")
     
     def __str__(self): 
         return "Car going " + str(self.speed) + "/" + str(self.topSpeed) + " kmph."
