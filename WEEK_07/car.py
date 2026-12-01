@@ -41,12 +41,50 @@ class Car:
     def __str__(self): 
         return "Car going " + str(self.speed) + "/" + str(self.topSpeed) + " kmph."
 
+#TASK2.1
+car1 = Car(250)
+print(car1)
 
-car1 = Car(100)
-print(car1)
-car1.accelerate()
-car1.accelerate()
-car1.accelerate()
-print(car1)
-car1.decelerate()
-print(car1)
+#TASK2.2 & TASK2.3
+try:
+    car2 = Car(-99)
+    print(car2)
+except Exception as e:
+    print(e)
+
+#TASK2.4 & TASK2.5
+try:
+    for i in range(30):
+        car1.accelerate()
+        print(car1)
+
+except Exception as e:
+    print(e)
+
+#TASK2.6 & TASK2.7
+    for i in range(30):
+            try:
+                car1.decelerate()
+                print(car1)
+
+            except Exception as e:
+                print(e)
+
+#TASK8 
+try:
+    topSpeed = float(input("Enter the top speed: "))
+    car1.setTopSpeed(topSpeed)
+
+except ValueError as e:
+    print(e)
+
+# car1 = Car(100)
+# print(car1)
+# car1.accelerate()
+# car1.accelerate()
+# car1.accelerate()
+# print(car1)
+# car1.decelerate()
+# print(car1)
+
+
