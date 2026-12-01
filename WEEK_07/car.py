@@ -1,6 +1,6 @@
 #
 # Academic Integrity Statement
-# filename: "practical_07.py"
+# filename: "car.py"
 # author: Prabhav Mayankkumar BHAGAT
 # student id: 524555
 # email: 524555@learning.eynesbury.edu.au
@@ -10,11 +10,11 @@
 
 class Car: 
     def __init__(self, topSpeed): 
-        self.speed = speed
+        self.speed = 0
         self.setTopSpeed(topSpeed)
     
     def setTopSpeed(self,topSpeed):
-        if topSpeed < 0: 
+        if topSpeed > 0: 
             self.topSpeed = topSpeed 
         else: 
             raise Exception("Invalid top speed: "+str(topSpeed))
@@ -22,15 +22,17 @@ class Car:
     def getTopSpeed(self): 
         return self.topSpeed
     
-    def getSpeed(self): 
-        self.speed += 10
+    def getSpeed(self):
+        return self.speed 
 
+    def accelerate(self): 
+        self.speed += 10
         if self.speed > self.topSpeed: 
             self.speed = self.topSpeed 
             raise Exception("Cannot accelerate above top speed: "+str(self.topSpeed))
     
     def decelerate(self): 
-        sef.speed -= 10
+        self.speed -= 10
 
         if self.speed < 0: 
             self.speed = 0 
@@ -39,3 +41,12 @@ class Car:
     def __str__(self): 
         return "Car going " + str(self.speed) + "/" + str(self.topSpeed) + " kmph."
 
+
+car1 = Car(100)
+print(car1)
+car1.accelerate()
+car1.accelerate()
+car1.accelerate()
+print(car1)
+car1.decelerate()
+print(car1)
