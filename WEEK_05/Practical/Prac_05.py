@@ -47,13 +47,7 @@ class Person:
         return surname + " " + initials
 
 # Task 1 & 1.2 testing
-
-programmer = Person(['Augusta', 'Ada', 'King'], 36)
-print(programmer.getFullName(), 'is', programmer.getAge())
-programmer.birthday()
-print(programmer.getFullName(), 'is', programmer.getAge())
-print(programmer.getNameHarvardFormat())
-print(programmer)
+    
 
 
 #TASK 02

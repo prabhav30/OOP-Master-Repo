@@ -116,4 +116,5 @@ class Employee2(Person, Worker):
                 '\nPosition: ' + self.position +
                 '\n----------------------------' +
                 '\nTax File Number: ' + str(self.tax_file_number) +
-                '\nSuper Number: ' + str(self.super_number))
+                '\nSuper Number: ' + str(self.super_number))\
+
