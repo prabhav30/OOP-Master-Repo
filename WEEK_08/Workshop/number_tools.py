@@ -4,3 +4,14 @@ def is_even(n):
         return n % 2 == 0
     else:
         raise TypeError("Only int is allowed.")
+
+def average(numbers):
+    
+    if not isinstance(numbers, list):
+        raise TypeError("Argument must be a list.")
+    if len(numbers) == 0:
+        raise ValueError("List must not be empty.")
+    for number in numbers:
+        if not isinstance(number, (int, float)):
+            raise TypeError("All items must be int or float.")
+    return sum(numbers) / len(numbers)
