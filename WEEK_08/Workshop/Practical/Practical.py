@@ -86,3 +86,17 @@ class Oval(Shape2D):
     def area(self):
         return 3.14 * (self.width / 2) * (self.height / 2)
 
+#task 3.2 
+
+if __name__ == "__main__":
+    shapes = [
+        Oval(3,4),
+        Oval(2,5),
+        Oval(4,6)
+    ]
+
+    for shape in shapes:
+        print(shape)
+        pass
+    pass
+
