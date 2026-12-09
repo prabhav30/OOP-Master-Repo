@@ -155,7 +155,35 @@ def __str__(self):
         f"Volume: {self.volume()}"
     )
 
-#task 4.3 
+#task 5.1 
+class Box(Shape3D):
+
+    def __init__(self, width, height, depth):
+        super().__init__(width, height, depth)
+
+    def volume(self):
+        return self.width * self.height * self.depth
+
+    def area(self):
+        area_1 = self.width * self.height
+        area_2 = self.width * self.depth
+        area_3 = self.height * self.depth
+
+        half_surface_area = area_1 + area_2 + area_3
+        total_area = half_surface_area * 2
+        return total_area
+
+#task 5.2
+     if __name__ == "__main__":
+    shapes = [box(3, 4, 2),
+              box(4, 2, 5)]
+
+    for shape in shapes:
+        print(shape)
+        pass
+    pass
+
+#task 5.3    
 class Cube(Box):
 
     def __init__(self, width):
@@ -166,5 +194,4 @@ class Cube(Box):
 
     def volume(self):
         return super().volume()
-
         
