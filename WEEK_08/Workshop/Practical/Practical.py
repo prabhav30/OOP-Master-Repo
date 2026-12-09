@@ -207,3 +207,34 @@ if __name__ == "__main__":
         print(shape)
         pass
     pass        
+
+#task 6.1 
+class ball(Shape3D):
+    def __init__(self, width):
+        super().___init__(width, width, width)
+        self.__radius = width / 2
+        return None
+
+    @property
+    def radius(self):
+        return self.__radius
+
+
+# Task 6.2
+    def area(self):
+        return 4 * pi * self.radius * self.radius
+
+    def volume(self):
+        return 4 * pi * self.radius * self.radius * self.radius / 3
+
+
+# Task 6.3
+if __name__ == "__main__":
+    shapes = [ball(4),
+              ball(3),
+              ball(5)]
+
+    for shape in shapes:
+        print(shape)
+        pass
+    pass
