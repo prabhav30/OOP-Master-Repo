@@ -100,3 +100,10 @@ if __name__ == "__main__":
         pass
     pass
 
+#task 3.3 
+class Circle(Oval):
+    def __init__(self, radius): 
+        super().__init__(width,width)
+
+    def area(self): 
+        return super().area()
