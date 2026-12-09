@@ -107,3 +107,20 @@ class Circle(Oval):
 
     def area(self): 
         return super().area()
+
+#task 3.4
+    if __name__ == "__main__":
+
+    shapes = [
+        Rectangle(3, 4),
+        Rectangle(5, 6),
+        Rectangle(2, 3)
+    ]
+
+    for shape in shapes:
+        print("Width:", shape.width)
+        print("Height:", shape.height)
+        print("Area:", shape.area())
+        print()
+    
+
