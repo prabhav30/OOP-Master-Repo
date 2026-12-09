@@ -124,3 +124,19 @@ class Circle(Oval):
         print()
     
 
+#task 4.1
+
+class Shape3D(Shape2D):
+
+    def __init__(self, width, height, depth):
+        super().__init__(width, height)
+
+        self.__depth = depth
+
+    @property
+    def depth(self):
+        return self.__depth
+
+    @depth.setter
+    def depth(self, new_depth):
+        self.__depth = new_depth
