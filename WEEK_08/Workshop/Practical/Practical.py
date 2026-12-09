@@ -29,8 +29,16 @@ class Shape2D(abc.ABC):
     def area(self) -> None: 
         raise NotImplementedError()
 
+
 #task 2.1
     class Rectangle(Shape2D):
 
         def area(self) -> float: 
             return self.width * self.height
+
+#test code 
+# rectangle = Rectangle(10, 5)
+
+# print(rectangle.width)
+# print(rectangle.height)
+# print(rectangle.area())    
