@@ -140,3 +140,31 @@ class Shape3D(Shape2D):
     @depth.setter
     def depth(self, new_depth):
         self.__depth = new_depth
+
+#task 4.2
+@abc.abstractmethod
+def volume(self):
+    raise NotImplementedError()
+
+
+def __str__(self):
+    return (
+        f"{self.__class__.__name__}\n"
+        f"{self.width}x{self.height}x{self.depth}\n"
+        f"Area: {self.area()}\n"
+        f"Volume: {self.volume()}"
+    )
+
+#task 4.3 
+class Cube(Box):
+
+    def __init__(self, width):
+        super().__init__(width, width, width)
+
+    def area(self):
+        return super().area()
+
+    def volume(self):
+        return super().volume()
+
+        
