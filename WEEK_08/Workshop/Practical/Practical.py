@@ -55,7 +55,7 @@ class Shape2D(abc.ABC):
         for shape in shapes:
             print(shape)
 
-
+#task 2.3
 class Sqaure(Rectangle): 
 
     def__init__(self, width): 
@@ -63,3 +63,16 @@ class Sqaure(Rectangle):
 
     def area(self): 
         return self.width * self.width
+
+#task 2.4
+
+    if __name__ == "__main__":
+        shapes = [ 
+            Sqauare(4),
+            Rectangle(2,3), 
+            Rectangle(6,3)
+            Square(5)
+        ]
+
+        for shape in shapes: 
+            print(shape)
