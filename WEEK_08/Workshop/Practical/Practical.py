@@ -76,3 +76,13 @@ class Sqaure(Rectangle):
 
         for shape in shapes: 
             print(shape)
+
+#task 3.1
+
+class Oval(Shape2D): 
+    def __init__(self, width, height):
+        super().__init__(width, height)
+    
+    def area(self):
+        return 3.14 * (self.width / 2) * (self.height / 2)
+
