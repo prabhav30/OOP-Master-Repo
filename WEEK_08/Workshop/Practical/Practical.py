@@ -194,4 +194,16 @@ class Cube(Box):
 
     def volume(self):
         return super().volume()
-        
+
+#task 5.4
+# Task 5.4
+if __name__ == "__main__":
+    shapes = [cube(4),
+              box(2, 3, 4),
+              box(2, 5, 3),
+              cube(5)]
+
+    for shape in shapes:
+        print(shape)
+        pass
+    pass        
