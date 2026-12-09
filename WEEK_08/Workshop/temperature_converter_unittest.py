@@ -13,4 +13,15 @@ class TestConverter(unittest.TestCase):
         # Test errors
         self.assertRaises(TypeError, f_to_c, 'freezing')
 
+
+def test_celsius_to_fahrenheit(self):
+    # Test freezing
+    self.assertEqual(c_to_f(0), 32)
+    # Test boiling
+    self.assertEqual(c_to_f(100), 212)
+    # Test negative
+    self.assertAlmostEqual(c_to_f(-0.5555555555), 31.0)
+    # Test error
+    self.assertRaises(TypeError, c_to_f, 'freezing')
+
 unittest.main()

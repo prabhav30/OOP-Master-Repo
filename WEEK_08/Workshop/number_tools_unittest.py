@@ -1,3 +1,4 @@
+import numbers
 import unittest
 from number_tools import *
 
@@ -13,4 +14,20 @@ class TestNumberTools(unittest.TestCase):
         # Test errors
         self.assertRaises(TypeError, is_even, 3.5)
 
-unittest.main()
+    def average(numbers):
+    
+        if not isinstance(numbers, list):
+            raise TypeError("Argument must be a list.")
+
+        if len(numbers) == 0:
+            raise ValueError("List must not be empty.")
+
+        for n in numbers:
+            if not isinstance(n, (int, float)):
+                raise TypeError("All items must be int or float.")
+
+        return sum(numbers) / len(numbers)
+
+if __name__ == '__main__':
+    unittest.main()
+
