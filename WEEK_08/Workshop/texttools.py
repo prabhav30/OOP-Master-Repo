@@ -1,5 +1,5 @@
 def count_vowels(text):
-    '''Return the number of vowels in a string.'''
+    
     if not isinstance(text, str):
         raise TypeError("Argument must be a string.")
 
