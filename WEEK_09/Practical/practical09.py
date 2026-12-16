@@ -65,4 +65,21 @@ class Date:
             return f"{self.day} {Date.getMonthName(self.month)}, {self.year}"
 
     def __lt__(self, other):
-            return (self.year, self.month, self.day) < (other.year, other.month, other.day)
+            return (self.year, self.month, self.day) < (other.year, other.month, other.day)\
+
+
+d1 = Date(18, 2, 2020)
+d2 = Date(3, 3, 2020)
+
+if d1 < d2:
+    print(d1, "is less than", d2)
+elif d2 < d1:
+    print(d1, "is more than", d2)
+else:
+    print(d1, "is equal to", d2)
+
+for values in [(32, 1, 2020), (1, 13, 2020), (29, 2, 1900)]:
+    try:
+        Date(*values)
+    except Exception as error:
+        print(error)
