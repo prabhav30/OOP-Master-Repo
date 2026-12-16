@@ -13,6 +13,7 @@ class TestConverter(unittest.TestCase):
         # Test errors
         self.assertRaises(TypeError, f_to_c, 'freezing')
 
+<<<<<<< HEAD
     def test_celsius_to_fahrenheit(self):
         # Test freezing and boiling points, a float, and invalid input.
         self.assertEqual(c_to_f(0), 32)
@@ -20,5 +21,17 @@ class TestConverter(unittest.TestCase):
         self.assertAlmostEqual(c_to_f(-0.5555555555), 31.0)
         self.assertRaises(TypeError, c_to_f, 'freezing')
 
+=======
+
+def test_celsius_to_fahrenheit(self):
+    # Test freezing
+    self.assertEqual(c_to_f(0), 32)
+    # Test boiling
+    self.assertEqual(c_to_f(100), 212)
+    # Test negative
+    self.assertAlmostEqual(c_to_f(-0.5555555555), 31.0)
+    # Test error
+    self.assertRaises(TypeError, c_to_f, 'freezing')
+>>>>>>> 6763e3ff5c32132040c4b41ff62db5d21da78e16
 
 unittest.main()
