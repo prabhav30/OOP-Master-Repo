@@ -47,3 +47,22 @@ class Date:
             and cls.isValidYear(year)
             and 1 <= day <= cls.getDaysInMonth(month, year)
         )
+
+
+    def __init__(self, day, month, year):
+            if not Date.isValidYear(year):
+                raise Exception("Invalid year")
+            if not Date.isValidMonth(month):
+                raise Exception("Invalid month")
+            if not Date.isValidDay(day, month, year):
+                raise Exception("Invalid day")
+
+            self.day = day
+            self.month = month
+            self.year = year
+
+    def __str__(self):
+            return f"{self.day} {Date.getMonthName(self.month)}, {self.year}"
+
+    def __lt__(self, other):
+            return (self.year, self.month, self.day) < (other.year, other.month, other.day)
